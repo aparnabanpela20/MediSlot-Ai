@@ -1,0 +1,47 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Environment / Secrets ────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── Package build artifacts ──────────────────────────────────
+*.egg-info/
+dist/
+build/
+doctor_appointment_agentic.egg-info/
+
+# ── Jupyter Notebooks (optional — remove if you want to track)
+# notebook/
+
+# ── Scratch / test scripts (local dev only) ──────────────────
+scratch/
+
+# ── Screenshot HTML mockups (local dev only) ─────────────────
+screenshots/
+
+# ── CSV data at root (generated during tests) ────────────────
+doctor_availability.csv
+
+# ── IDE / OS ─────────────────────────────────────────────────
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
